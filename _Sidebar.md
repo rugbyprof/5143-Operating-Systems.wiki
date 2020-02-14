@@ -3,7 +3,7 @@
   * [[Scheduling_Queue]]
   * [[Synchronization]]
   * [[Creation]]
-  * [[Inter_Process_Communication]]
+  * [Inter_Process_Communication](Inter_Process_Communication.md)
   * [[Remote_Procedure_Calls]]
   * [[Structures]]
 ----
