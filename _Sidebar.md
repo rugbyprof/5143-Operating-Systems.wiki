@@ -7,7 +7,7 @@
   * [[Remote_Procedure_Calls]]
   * [[Structures]]
 ----
-#### CPU_Scheduling
+### CPU_Scheduling
 * **[[CPU_Scheduling]]**
   * [[Benefits]]
   * [[Algorithms]]
