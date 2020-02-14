@@ -1,85 +1,87 @@
-- Basics
-- Processes
-- Process : Control Block
-- Process : Scheduling Queue
-- Process : Synchronization
-- Process : Creation
-- Process : Inter Process Communication
-- Process : Remote Procedure Calls
-- Process : Structures
-- CPU Scheduling
-- CPU Scheduling : Benefits
-- CPU Scheduling : Algorithms
-- Critical Section Problem
-- Semaphores
-- Classic Synchronization Problems
-- Monitors
-- Atomic Transactions
-- Deadlock
-- Deadlock : Prevention
-- Deadlock : Avoidance
-- Deadlock : Detection
-- Deadlock : Recovery
-- Memory Management Swapping Processes
-- Memory Management
-- Memory Allocation
-- Memory Management Paging
-- Memory Management Segmentation
-- I/O System
-- Application I/O Interface
-- Kernel I/O Subsystems
-- RTOS
-- Real Time System 
-- Implementing RTOS
-- Real Time Cpu Scheduling
-- Multimedia Systems
-- Multimedia Systems : Compression
-- Multimedia Systems : CPU & Disk Scheduling
-- Multimedia Systems : Network Management
-- Security : User Authentication
-- Security : Program & System Threats
-- Security : Securing Systems
-- Security : Intrusion Detection
-- Security : Cryptography
-- Secondary Storage
-- Linux
-- Threads
-- Threads : User & Kernel Threads
-- Threads : Multi Threading Models
-- Threads : Fork & Exec System Calls
-- Threads : Thread Cancellation
-- Threads : Signal Handling
-- Threads : Thread Pools
-- Virtual Memory
-- Virtual Memory : Demand Paging
-- Virtual Memory : Replacement Algorithms
-- Virtual Memory : Frames Allocation
-- Virtual Memory : Thrashing
-- File System
-- File System : Implementation
-- File System : Access Methods
-- File System : Directory Structure
-- File System : Mounting & Sharing
-- File System : Interface Protection
-- File System : Allocation Methods
-- File System : Performance
-- File System : Recovery
-- File System : Network File System
-- I/O Subsystem
-- Disk Scheduling
-- Disk Management
-- Swap Space Management
-- Mass Storage : RAID Structure
-- Mass Storage : Tertiary Storage
-- Protection Access Matrix
-- Protection
-- Security
-- Memory Protection
-- Access Rights Revocation
-- Distributed OS
-- Distributed OS : Types & Resource Sharing
-- Distributed OS : Network Structure
-- Distributed OS : Robustness of Systems
-- Distributed OS : File System
-- Distributed OS : Coordination
-- Distributed OS : Synchornization
+* Basics
+* Processes
+    * Control Block
+    * Scheduling Queue
+    * Synchronization
+    * Creation
+    * Inter Process Communication
+    * Remote Procedure Calls
+    * Structures
+* CPU Scheduling
+    * Benefits
+    * Algorithms
+* Critical Section Problem
+* Semaphores
+* Classic Synchronization Problems
+* Monitors
+* Atomic Transactions
+* Deadlock
+    * Prevention
+    * Avoidance
+    * Detection
+    * Recovery
+* Memory Management
+    * Swapping Processes
+    * Paging
+    * Segmentation
+* Memory Allocation
+* I/O System
+* Application I/O Interface
+* Kernel I/O Subsystems
+* RTOS
+* Real Time System 
+* Implementing RTOS
+* Real Time Cpu Scheduling
+* Multimedia Systems
+    * Compression
+    * CPU & Disk Scheduling
+    * Network Management
+* Security 
+    * User Authentication
+    * Program & System Threats
+    * Securing Systems
+    * Intrusion Detection
+    * Cryptography
+* Secondary Storage
+* Linux
+* Threads
+    * User & Kernel Threads
+    * Multi Threading Models
+    * Fork & Exec System Calls
+    * Thread Cancellation
+    * Signal Handling
+    * Thread Pools
+* Virtual Memory
+    * Demand Paging
+    * Replacement Algorithms
+    * Frames Allocation
+    * Thrashing
+* File System
+    * Implementation
+    * Access Methods
+    * Directory Structure
+    * Mounting & Sharing
+    * Interface Protection
+    * Allocation Methods
+    * Performance
+    * Recovery
+    * Network File System
+* I/O Subsystem
+* Disk Scheduling
+* Disk Management
+* Swap Space Management
+* Mass Storage 
+    * RAID Structure
+    * Tertiary Storage
+* Protection Access Matrix
+* Protection
+* Security
+* Memory Protection
+* Access Rights Revocation
+* Distributed OS
+    * Types & Resource Sharing
+    * Network Structure
+    * Robustness of Systems
+    * File System
+    * Coordination
+    * Synchornization
