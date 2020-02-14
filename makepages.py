@@ -13,7 +13,7 @@ for line in lines:
     line = line.strip()
     line = line[4:-2]
     title = line.strip()
-    line = line.replace(' ','_')
+    line = line.replace(' ','-')
     line = line.replace('/','')
     line = line.replace('&','and')
     fname = line + '.md'
