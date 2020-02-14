@@ -7,7 +7,7 @@
   * [[Remote_Procedure_Calls]]
   * [[Structures]]
 ----
-**CPU_Scheduling**
+#### CPU_Scheduling
 * **[[CPU_Scheduling]]**
   * [[Benefits]]
   * [[Algorithms]]
@@ -45,7 +45,7 @@
   * [[CPU_and_Disk_Scheduling]]
   * [[Network_Management]]
 ----
-* [[Security ]]
+* [[Security]]
   * [[User_Authentication]]
   * [[Program_and_System_Threats]]
   * [[Securing_Systems]]
