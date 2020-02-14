@@ -30,9 +30,9 @@
     * [[Segmentation]]
 ----
 * [[Memory Allocation]]
-* [[I/O System]]
-    * [[Application I/O Interface]]
-    * [[Kernel I/O Subsystems]]
+* [[IO System]]
+    * [[Application IO Interface]]
+    * [[Kernel IO Subsystems]]
 ----
 * [[Real Time Systems ]]
     * [[RTOS]]
@@ -79,7 +79,7 @@
     * [[Recovery]]
     * [[Network File System]]
 ----
-* [[I/O Subsystem]]
+* [[IO Subsystem]]
     * [[Disk Scheduling]]
     * [[Disk Management]]
     * [[Swap Space Management]]
