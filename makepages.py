@@ -20,7 +20,7 @@ for line in lines:
     f = os.path.join("/Users/griffin/1-Courses/5143-Operating-Systems.wiki/",fname)
     print(fname)
     ff = open(f,"w")
-    ff.write("## "+title+"\n#### Updated: 13 Feb 2020 @ 2320\n#### Update By: _______________\n\n")
+    ff.write("## "+title+"\n#### Updated: 13 Feb 2020 @ 2320\n<sup>Updated By: Whoever Authored Page</sup>\n\n")
     #subprocess.call(['echo', "## "+title , ">", f])
     ff.close()
 
