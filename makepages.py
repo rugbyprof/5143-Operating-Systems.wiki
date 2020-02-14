@@ -12,8 +12,8 @@ for line in lines:
         continue
     line = line.strip()
     line = line[4:-2]
-    title = line
-    line = line.replace(' ','-')
+    title = line.strip()
+    line = line.replace(' ','_')
     line = line.replace('/','')
     line = line.replace('&','and')
     fname = line + '.md'
