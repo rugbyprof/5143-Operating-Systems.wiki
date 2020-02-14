@@ -10,6 +10,7 @@
 * [[CPU Scheduling]]
     * [[Benefits]]
     * [[Algorithms]]
+**Synchronization**
 * [[Critical Section Problem]]
 * [[Semaphores]]
 * [[Classic Synchronization Problems]]
