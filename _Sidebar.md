@@ -6,53 +6,54 @@
     * [[Inter Process Communication]]
     * [[Remote Procedure Calls]]
     * [[Structures]]
-
+----
 * [[CPU Scheduling]]
     * [[Benefits]]
     * [[Algorithms]]
-
+----
 * [[Synchronization]]
     * [[Critical Section Problem]]
     * [[Semaphores]]
     * [[Classic Synchronization Problems]]
     * [[Monitors]]
     * [[Atomic Transactions]]
-
+----
 * [[Deadlock]]
     * [[Prevention]]
     * [[Avoidance]]
     * [[Detection]]
     * [[Recovery]]
-
+----
 * [[Memory Management]]
     * [[Swapping Processes]]
     * [[Paging]]
     * [[Segmentation]]
-
+----
 * [[Memory Allocation]]
 * [[I/O System]]
-* [[Application I/O Interface]]
-* [[Kernel I/O Subsystems]]
+    * [[Application I/O Interface]]
+    * [[Kernel I/O Subsystems]]
+----
 * [[Real Time Systems ]]
     * [[RTOS]]
     * [[Implementing RTOS]]
     * [[Real Time Cpu Scheduling]]
-
+----
 * [[Multimedia Systems]]
     * [[Compression]]
     * [[CPU & Disk Scheduling]]
     * [[Network Management]]
-
+----
 * [[Security ]]
     * [[User Authentication]]
     * [[Program & System Threats]]
     * [[Securing Systems]]
     * [[Intrusion Detection]]
     * [[Cryptography]]
-
+----
 * [[Secondary Storage]]
 * [[Linux]]
-
+----
 * [[Threads]]
     * [[User & Kernel Threads]]
     * [[Multi Threading Models]]
@@ -60,13 +61,13 @@
     * [[Thread Cancellation]]
     * [[Signal Handling]]
     * [[Thread Pools]]
-
+----
 * [[Virtual Memory]]
     * [[Demand Paging]]
     * [[Replacement Algorithms]]
     * [[Frames Allocation]]
     * [[Thrashing]]
-
+----
 * [[File System]]
     * [[Implementation]]
     * [[Access Methods]]
@@ -77,22 +78,22 @@
     * [[Performance]]
     * [[Recovery]]
     * [[Network File System]]
-
+----
 * [[I/O Subsystem]]
     * [[Disk Scheduling]]
     * [[Disk Management]]
     * [[Swap Space Management]]
-
+----
 * [[Mass Storage ]]
     * [[RAID Structure]]
     * [[Tertiary Storage]]
-
+----
 * [[Security]]
      * [[Protection]]
      * [[Protection Access Matrix]]
      * [[Memory Protection]]
      * [[Access Rights Revocation]]
-
+----
 * [[Distributed OS]]
     * [[Types & Resource Sharing]]
     * [[Network Structure]]
