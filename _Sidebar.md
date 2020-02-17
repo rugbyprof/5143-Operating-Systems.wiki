@@ -1,6 +1,7 @@
 ### [[Home]]
 
 ### [[Processes]]
+
 * [[Control Block]]
 * [[Scheduling Queue]]
 * [[Synchronization]]
@@ -9,7 +10,7 @@
 * [[Remote Procedure Calls]]
 * [[Structures]]
 
-### CPU Scheduling
+### [[CPU Scheduling]]
 
 * [[Scheduling]]
 * [[Benefits]]
@@ -30,15 +31,14 @@
 * [[Detection]]
 * [[Recovery]]
 
+### [[Memory Management]]
 
-* [[Memory Management]]
 * [[Swapping Processes]]
 * [[Paging]]
 * [[Segmentation]]
-* 
-
-
 * [[Memory Allocation]]
+
+
 * [[IO System]]
 * [[Application IO Interface]]
 * [[Kernel IO Subsystems]]
@@ -64,9 +64,8 @@
 * [[Intrusion Detection]]
 * [[Cryptography]]
 
-### Threads
+### [[Threads]]
 
-* [[Threads]]
 * [[User and Kernel Threads]]
 * [[Multi Threading Models]]
 * [[Fork and Exec System Calls]]
@@ -82,9 +81,8 @@
 * [[Frames Allocation]]
 * [[Thrashing]]
 
-### [[File System]]
+### [[File Systems]]
 
-* [[File System]]
 * [[Implementation]]
 * [[Access Methods]]
 * [[Directory Structure]]
@@ -114,7 +112,8 @@
 * [[Memory Protection]]
 * [[Access Rights Revocation]]
 ----
-* [[Distributed OS]]
+### [[Distributed OS]]
+
 * [[Types and Resource Sharing]]
 * [[Network Structure]]
 * [[Robustness of Systems]]
