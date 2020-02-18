@@ -1,122 +1,94 @@
-### [[Home]]
+## [[Home]]
 
-### [[Processes]]
+### [[General]]
+* [[Purpose of An Operating System]]
+* [[Kernel]]
+* [[System Calls]]
+* [[System Programs]]
 
-* [[Control Block]]
-* [[Scheduling Queue]]
-* [[Synchronization]]
-* [[Creation]]
+### [[Multi]]
+* [[Multiprogramming]]
+* [[Multiprocessing]]
+* [[Multitasking]]
+* [[Multithreading]]
+
+### [[Processes Management]]
+
+#### [[Processes]]
+
+* [[What is a Process]]
+* [[Process States]]
+* [[Process Control Block]]
 * [[Inter Process Communication]]
-* [[Remote Procedure Calls]]
-* [[Structures]]
+* [[Process Scheduling]]
 
-### [[CPU Scheduling]]
+#### [[Threads]]
+* [[Process vs Thread]]
+* [[Types of Threads]]
 
-* [[Scheduling]]
-* [[Benefits]]
-* [[Algorithms]]
 
-### [[Synchronization]]
+#### [[CPU Scheduling]]
 
+* [[Overview]]
+* [[Scheduling Algorithms]]
+
+#### [[Process Synchronization]]
+
+* [[Principles of Concurrency]]
 * [[Critical Section Problem]]
+* [[Mutual Exclusion]]
 * [[Semaphores]]
-* [[Classic Synchronization Problems]]
 * [[Monitors]]
 * [[Atomic Transactions]]
+* [[Message Passing]]
+* [[Readers/Writers Problem]]
+* [[Other Classic Synchronization Problems]]
 
-### [[Deadlock]]
+### [[Deadlock & Starvation]]
 
-* [[Prevention]]
-* [[Avoidance]]
-* [[Detection]]
-* [[Recovery]]
+* [[Deadlock]]
+  * [[Prevention]]
+  * [[Avoidance]]
+  * [[Detection]]
+  * [[Recovery]]
+* [[Dining Philosophers Problem]]
 
 ### [[Memory Management]]
 
-* [[Swapping Processes]]
+#### [[Main Memory]]
+
+* [[Background]]
+* [[Swapping]]
+* [[Contiguous Memory Allocation]]
 * [[Paging]]
+* [[Page Table]]
 * [[Segmentation]]
-* [[Memory Allocation]]
 
+#### [[Virtual Memory]]
 
-* [[IO System]]
-* [[Application IO Interface]]
-* [[Kernel IO Subsystems]]
-
-
-* [[Real Time Systems]]
-* [[RTOS]]
-* [[Implementing RTOS]]
-* [[Real Time Cpu Scheduling]]
-
-
-* [[Multimedia Systems]]
-* [[Compression]]
-* [[CPU and Disk Scheduling]]
-* [[Network Management]]
-
-### [[Security]]
-
-* [[Security]]
-* [[User Authentication]]
-* [[Program and System Threats]]
-* [[Securing Systems]]
-* [[Intrusion Detection]]
-* [[Cryptography]]
-
-### [[Threads]]
-
-* [[User and Kernel Threads]]
-* [[Multi Threading Models]]
-* [[Fork and Exec System Calls]]
-* [[Thread Cancellation]]
-* [[Signal Handling]]
-* [[Thread Pools]]
-
-### [[Virtual Memory]]
-
-* [[Virtual Memory]]
+* [[Background]]
 * [[Demand Paging]]
-* [[Replacement Algorithms]]
-* [[Frames Allocation]]
+* [[Copy-on-Write]]
+* [[Page Replacement]]
+* [[Allocation of Frames]]
 * [[Thrashing]]
+* [[Memory-Mapped Files]]
 
-### [[File Systems]]
+### [[Storage Management]]
 
-* [[Implementation]]
-* [[Access Methods]]
-* [[Directory Structure]]
-* [[Mounting and Sharing]]
-* [[Interface Protection]]
-* [[Allocation Methods]]
-* [[Performance]]
-* [[Recovery]]
-* [[Network File System]]
+#### [[File System Interface]]
 
-* [[Secondary Storage]]
-* [[Linux]]
+* [[File System Structure]]
+* [[File System Implementation]]
+* [[Directory Implementation]]
 
-----
-* [[IO Subsystem]]
-* [[Disk Scheduling]]
-* [[Disk Management]]
-* [[Swap Space Management]]
-----
-* [[Mass Storage]]
-* [[RAID Structure]]
-* [[Tertiary Storage]]
-----
-* [[Security]]
-* [[Protection]]
-* [[Protection Access Matrix]]
-* [[Memory Protection]]
-* [[Access Rights Revocation]]
-----
-### [[Distributed OS]]
 
-* [[Types and Resource Sharing]]
-* [[Network Structure]]
-* [[Robustness of Systems]]
-* [[File System]]
-* [[Coordination]]
-* [[Synchronization]]
+#### [[Mass-Storage]]
+
+
+#### [[IO Systems]]
+
+### [[Distributed Systems]]
+
+
+### [[Protection And Security]]

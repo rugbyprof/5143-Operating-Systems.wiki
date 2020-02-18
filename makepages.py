@@ -21,9 +21,9 @@ for line in lines:
         fname = line + '.md'
         f = os.path.join("/Users/griffin/Code/Courses/1-Current_Courses/5143-Operating-Systems.wiki/",fname)
         print(fname)
-    #ff = open(f,"w")
-    #ff.write("## "+title+"\n#### Updated: 13 Feb 2020 @ 2320\n<sup>Updated By: Whoever Authored Page</sup>\n\n")
-    #subprocess.call(['echo', "## "+title , ">", f])
-    #ff.close()
+    ff = open(f,"w")
+    ff.write("## "+title+"\n#### Updated: 13 Feb 2020 @ 2320\n<sup>Updated By: Whoever Authored Page</sup>\n\n")
+    subprocess.call(['echo', "## "+title , ">", f])
+    ff.close()
 
     
