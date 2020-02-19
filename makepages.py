@@ -11,6 +11,7 @@ for line in lines:
     if "--" in line:
         continue
     line = line.strip()
+    line = line.replace('#','')
     line = line[4:-2]
     title = line.strip()
     line = line.replace(' ','-')
