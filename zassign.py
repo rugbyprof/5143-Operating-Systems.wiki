@@ -40,7 +40,9 @@ print(len(pages))
 
 for user in users:
     udict[user] = []
-    for i in range(int(len(pages) / 11)):
+
+while len(pages) > 0:
+    for user in users:
         udict[user].append(pages.pop(0))
 
 
