@@ -17,3 +17,9 @@ The kernel is also in control of guarding against faults and malicious behaviour
 2. **Language-based protection**: As opposed to hardware-based protection, which stops user programs from accessing data they shouldn't at the hardware component level (say, the CPU stopping program execution when it notices a rule violation), language-based protection methods operate at the compiler level. If code was not compiled by an approved compiler, the kernel will refuse its execution. This puts the onus on the language developers, letting them design the compiler to discourage users from violating security requirements.
 
 Additional kernel responsibilities include inter-process communication and I/O device management. For the former, the kernel could utilize semaphores or message passing, where message passing provides more flexibility ***FILL IN MORE HERE***. As for the latter, the kernel operates the devices through their own drivers. The use of drivers reduces the complexity of programming for them, and provides a more abstract method of control for the kernel. The kernel will receive requests for a device and call the corresponding device function through the driver and let the device do the rest. 
+
+## Sources
+1. [Wikipedia](https://en.wikipedia.org/wiki/Kernel_(operating_system))
+2. [The Windows Club](https://www.thewindowsclub.com/what-is-a-kernel-in-os-what-are-the-types-of-kernel)
+3. [Quora](https://www.quora.com/What-exactly-is-the-Kernel-How-does-it-differ-from-OS)
+4. [webopedia](https://www.webopedia.com/TERM/K/kernel.html)
