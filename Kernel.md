@@ -25,17 +25,17 @@ There will be three major kernel design architectures discussed here: monolithic
 
 1. **Monolithic Kernels**: Traditionally used in UNIX-like systems, the monolithic kernel possesses all core operating system services and device drivers while residing in memory. This simple architecture makes them easy to understand and require less code, and execution speed is much faster. Monolithic kernels can also load modules (these extends the functionality of the kernel) dynamically, meaning you don't have to restart the PC to install them. However, these kernels are simple, designed to execute with fewer resources, and hard to debug; and since all code and drivers are linked, one bug could crash the entire system.
 
-![Monolithic kernel image](https://upload.wikimedia.org/wikipedia/commons/6/64/Kernel-simple.svg)
+![Monolithic kernel image](https://cs2.msutexas.edu/~opsysuser/images/monolithic.svg)
 
 <sup>[Click here for copyright info for this image](https://en.wikipedia.org/wiki/File:Kernel-simple.svg)</sup>
 
 2. **Microkernels**: These kernels possesses only the minimum amount of code necessary to produce OS functionality. These operations, like memory, process scheduling mechanisms, and inter-process communication, are executed within the kernel at the privileged level. All other non-essential functions (device drivers, file servers, etc.) are performed at the user-level, meaning the user has access to them and can control them. Since these kernels only includes at the privileged level functions that are necessary to the OS, they are quite secure. Also, a bug in a device driver is not likely to cause an entire system crash as it would in a monolithic kernel. Unfortunately, offering services are expensive compared to monolithic kernels, and microkernel have larger running memory footprints.
 
-![Microkernel design image](https://upload.wikimedia.org/wikipedia/commons/e/ec/Kernel-microkernel.svg)
+![Microkernel design image](https://cs2.msutexas.edu/~opsysuser/images/micro.svg)
 
 3. **Hybrid kernels**: These are the most common kernels, commercially, and are a combination of the monolithic and microkernels. Hybrid kernels will put some "non-essential" code in the privileged kernel space to reduce some overhead, but continue to leave code such as device drivers in the user space. These kernels cannot dynamically load modules like monolithic kernels. Also, module-to-kernel communication will be more difficult due to the limited capabilities of the module interfaces.
 
-![Hybrid kernel image](https://upload.wikimedia.org/wikipedia/commons/3/39/Kernel-hybrid.svg)
+![Hybrid kernel image](https://cs2.msutexas.edu/~opsysuser/images/hybrid.svg)
 
 
 
