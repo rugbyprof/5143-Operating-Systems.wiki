@@ -16,7 +16,7 @@ Direct-memory access (DMA) is a hardware-driven mechanism which allows devices d
 
 Devices can be categorized as either block, character, memory mapped file access, or network sockets (with a few special devices, like time-of-day clock or system timer). Block and character IO allow data to be accessed one block and one byte at a time, respectively. Memory-mapped file IO maps data to a set of memory addresses and uses the paging system in virtual memory to access it. Network devices transfer data most commonly through sockets, where data is sequentially written in and read out of both ends of a pipeline between two networked entities. The term for a bi-directional pipeline is "full-duplex."
 
-
+Blocking vs non-blocking IO: if a process issues a blocking IO request, the process must wait for the request to return before continuing its operations. The IO request is blocking the process from executing. However, a non-blocking request immediately returns, with the process continuing its operations, whether or not the requested IO is returned in completion or in part. The IO request does not block the process for operating. If one would prefer the IO request return in completion, asynchronous IO allows the process to continue operations but still listen for the IO request to finish and return.
 
 Scheduling
 
