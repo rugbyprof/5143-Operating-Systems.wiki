@@ -20,9 +20,10 @@ Blocking vs non-blocking IO: if a process issues a blocking IO request, the proc
 
 It is good practice to implement IO request scheduling to handle multiple IO requests of different magnitudes and priorities. Buffering involves devices writing data to a buffer. This data can be stockpiled until it reaches a decent size, at which point it is sent to the receiver. Buffering is kind to devices that operate slower than the device receiving the buffered data. It also supports copy semantics, since after data has been copied to the buffer, the application can change its version of the data and still maintain the original in the buffer for copying later. If an application wants faster access to data, the data can be cached. This is similar to buffering, but a caches holds a duplicate copy of data held elsewhere, whereas a buffer may hold the only version of a set of data. Spooling can be used for devices that do not support interleaved data streams (can't receive data from multiple sources). A SPOOL (Simultaneous Peripheral Operations On-Line) acts as a queue for data files. In the case of a printer, once a file is closed, the print-scheduler sends the files one-by-one to the appropriate printer. 
 
+NOTE: IO requests can return an error bit should a transient or permanent error occur. 
+
 ### Sources:
 1. [UIC](https://www.cs.uic.edu/~jbell/CourseNotes/OperatingSystems/13_IOSystems.html)
 2. [Tech Differences](https://techdifferences.com/difference-between-interrupt-and-polling-in-os.html)
 3. [gauss.ececs.us.edu](http://gauss.ececs.uc.edu/Courses/c4029/lectures/dma.pdf)
 4. [Rukshani Athapathu on Medium](https://medium.com/coderscorner/tale-of-client-server-and-socket-a6ef54a74763)
-5. 
