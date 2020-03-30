@@ -1,4 +1,4 @@
 ## Multiprocessing
-#### Updated: 13 Feb 2020 @ 2320
-<sup>Updated By: Whoever Authored Page</sup>
+#### Updated: 30 Mar 2020 @ 1344
+<sup>Updated By: Corbin Matamoros</sup>
 
