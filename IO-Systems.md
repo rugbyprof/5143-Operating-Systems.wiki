@@ -4,7 +4,7 @@
 
 ### Definition: 
 
-The operating system management of all input and output devices, such as monitors, mice, disk drives, speakers, and USB devices. 
+The operating system management of all input and output devices, such as monitors, mice, disk drives, speakers, and USB devices. No IO can be performed in user mode; all must be done in kernel mode through system calls.
 
 ### Description:
 
@@ -18,10 +18,11 @@ Devices can be categorized as either block, character, memory mapped file access
 
 Blocking vs non-blocking IO: if a process issues a blocking IO request, the process must wait for the request to return before continuing its operations. The IO request is blocking the process from executing. However, a non-blocking request immediately returns, with the process continuing its operations, whether or not the requested IO is returned in completion or in part. The IO request does not block the process for operating. If one would prefer the IO request return in completion, asynchronous IO allows the process to continue operations but still listen for the IO request to finish and return.
 
-Scheduling
+It is good practice to implement IO request scheduling to handle multiple IO requests of different magnitudes and priorities. Buffering involves devices writing data to a buffer. This data can be stockpiled until it reaches a decent size, at which point it is sent to the receiver. Buffering is kind to devices that operate slower than the device receiving the buffered data. It also supports copy semantics, since after data has been copied to the buffer, the application can change its version of the data and still maintain the original in the buffer for copying later. If an application wants faster access to data, the data can be cached. This is similar to buffering, but a caches holds a duplicate copy of data held elsewhere, whereas a buffer may hold the only version of a set of data. Spooling can be used for devices that do not support interleaved data streams (can't receive data from multiple sources). A SPOOL (Simultaneous Peripheral Operations On-Line) acts as a queue for data files. In the case of a printer, once a file is closed, the print-scheduler sends the files one-by-one to the appropriate printer. 
 
 ### Sources:
 1. [UIC](https://www.cs.uic.edu/~jbell/CourseNotes/OperatingSystems/13_IOSystems.html)
 2. [Tech Differences](https://techdifferences.com/difference-between-interrupt-and-polling-in-os.html)
 3. [gauss.ececs.us.edu](http://gauss.ececs.uc.edu/Courses/c4029/lectures/dma.pdf)
-4. 
+4. [Rukshani Athapathu on Medium](https://medium.com/coderscorner/tale-of-client-server-and-socket-a6ef54a74763)
+5. 
