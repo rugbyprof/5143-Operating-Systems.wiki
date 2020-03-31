@@ -7,6 +7,8 @@
 * [[System Programs]]
 
 ### [[Multi]]
+* [[Software]]
+* [[Hardware]]
 * [[Multiprogramming]]
 * [[Multiprocessing]]
 * [[Multitasking]]
