@@ -9,10 +9,6 @@
 ### [[Multi]]
 * [[Software]]
 * [[Hardware]]
-* [[Multiprogramming]]
-* [[Multiprocessing]]
-* [[Multitasking]]
-* [[Multithreading]]
 
 ### [[Processes Management]]
 
