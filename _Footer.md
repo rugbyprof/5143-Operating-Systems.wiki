@@ -1,0 +1,1 @@
+A process is a running event based on a data set in system, using for separate scheduling resource for system, it is the basic structure for operating system.  
