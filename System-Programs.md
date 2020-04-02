@@ -32,6 +32,8 @@ There are many different types of utility software including:
 * Data backup and recovery software
 * [And many more](https://en.wikipedia.org/wiki/Utility_software)
 
+![](https://cs2.msutexas.edu/~opsysuser/images/Utility-Software_inside.png)
+
 # Sources
 1. Wikipedia: [System Software](https://en.wikipedia.org/wiki/System_software), [Application Software](https://en.wikipedia.org/wiki/Application_software), [Utility Software](https://en.wikipedia.org/wiki/Utility_software)
 2. [Turbofuture](https://turbofuture.com/computers/The-Five-Types-of-System-Software)
