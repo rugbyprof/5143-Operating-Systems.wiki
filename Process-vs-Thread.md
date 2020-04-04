@@ -25,7 +25,7 @@ When the computer has plentiful resources, however, processes user more resource
 ## Responsiveness
 Threads allow for greater programs responsiveness when a process has multiple tasks to perform independently. For example, a thread in a video game can block for user input, while another thread performs calculations.
 
-## Bugs and complexity
+## Fragility and unexpected results
 Because threads share and perform operations on the same data, race conditions can occur. An example of a race condition is where one thread checks if a value is x, and if so, performs an operation on it. But between the check and the operation, another thread changes the variable's value, resulting in inconsistent results.
 Another downside to sharing data is that if one thread fails, the entire process fails. For example, A browser that creates a new thread for each tab will become unresponsive if one tab crashes. But a browser that creates a new process for each tab will still run smoothly, aside from the single failed tab.
 
