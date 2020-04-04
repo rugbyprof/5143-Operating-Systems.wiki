@@ -19,7 +19,7 @@ Process A virtual locations 0 - 1023 map to physical locations 2048 - 3071. For 
 
 At their most basic, a page table entry only holds the mapping between virtual and physical address. However, on most modern systems, an entry in the page table contains more information, as seen in the image below:  
 ### 
-<img src="https://cs2.msutexas.edu/~opsysuser/images/PageTable_entry.png" >
+<img src="https://cs2.msutexas.edu/~opsysuser/images/PageTable_entry3.png" >
 
 
 #### Updated: 3 April 2020 @ 2242
