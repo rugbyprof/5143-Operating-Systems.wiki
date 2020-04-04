@@ -37,7 +37,7 @@
 * [[Mutual Exclusion]]
 * [[Semaphores]]
 * [[Monitors]]
-* [[Atomic Transactions]]
+* [[Atomic Operations]]
 * [[Message Passing]]
 * [[Readers/Writers Problem]]
 * [[Other Classic Synchronization Problems]]
