@@ -3,7 +3,7 @@
 <sup>Updated By: Ben Diekhoff</sup>
 
 ## Page Table
-A page is a data structure that the virtual memory system of OS uses to store the mapping between virtual and physical addresses. Processes in the CPU use virtual addresses, but main memory only uses physical addresses. 
+A page is a data structure that the virtual memory system of OS uses to store the mapping between virtual and physical addresses. Processes in the CPU use virtual addresses, but main memory only uses physical addresses. Page tables are necessary because of non-contiguous memory allocation and virtual memory.
 
 ## Purpose of the page table
 Processes use virtual memory because it allows them to assume they're working with one large chunk of contiguous memory. Two different processes can use memory location 1024 and each location will contain different information. In reality, the processes are using information from two separate physical locations in memory. When a process requests information from location 1024, the operating system needs a way to find it in physical memory. To do this, it uses the page table.
