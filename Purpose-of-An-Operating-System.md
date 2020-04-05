@@ -1,3 +1,7 @@
+
+#### Updated: 3 April 2020 @ 1841
+<sup>Updated By: Ben Diekhoff</sup>
+
 # Purpose of An Operating System
 An operating system is software that that manages a computer's hardware and software. It serves as an interface between the computer and the user and is essential for performing any task on a computer.
 
@@ -22,7 +26,4 @@ Like the processor or memory, the OS is also responsible for [storing and access
 The OS manages devices, such as keyboards, mice, webcams, and any other [input/output systems](https://github.com/rugbyprof/5143-Operating-Systems/wiki/IO-Systems). It allows for processes to request information from a device, which prompts the OS to communicate with the device through a driver and return the data to the process.
 
 
-
-#### Updated: 3 April 2020 @ 1841
-<sup>Updated By: Ben Diekhoff</sup>
 
