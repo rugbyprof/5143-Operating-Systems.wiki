@@ -19,7 +19,7 @@ It's possible for a page table lookup to fail. One reason is due to programmer e
 Process A virtual locations 0 - 1023 map to physical locations 2048 - 3071. For process B, virtual locations 0 - 1023 map to physical locations 1024 - 2047. In reality, a page hold a larger range of addresses, but the logic is the same. Process A and B both request memory location 10. In this case, 10 is the offset, which is how the specific location is found from the range of addresses. The page table will point A and B to location 2048+10 and 1024+10, or 2058 and 1034.
 
 ## Data in a page table
-<img src="https://cs2.msutexas.edu/~opsysuser/images/PageTable_map.png" width="250">    
+<img src="https://cs2.msutexas.edu/~opsysuser/images/Mem_pageTable.jpg" width = 400>
 
 
 At their most basic, a page table entry only holds the mapping between virtual and physical address. However, on most modern systems, an entry in the page table contains more information, as seen in the image below:  
