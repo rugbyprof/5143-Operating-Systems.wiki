@@ -29,4 +29,4 @@ A [page table](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Page-Tab
 ## Segmentation
 <img src="https://cs2.msutexas.edu/~opsysuser/images/Mem_segment.jpg" width = 400>
 
-[Segmentation](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Segmentation) is similar to paging in the sense that both involve dividing memory up into blocks. However, while paging divides memory into fixed block sizes (usually 4KB), 
+[Segmentation](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Segmentation) is similar to paging in the sense that both involve dividing memory up into blocks. However, while paging divides memory into fixed block sizes (usually 4KB), segmentation divides memory in to variable-sized blocks. 
