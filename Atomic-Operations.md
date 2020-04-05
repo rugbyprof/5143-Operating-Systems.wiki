@@ -1,5 +1,5 @@
 
-#### Updated: 4 Apr 2020 @ 1618
+#### Updated: 5 April 2020 @ 0214
 <sup>Updated By: Ben Diekhoff</sup>
 
 ## Atomic Operations
