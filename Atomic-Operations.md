@@ -14,7 +14,7 @@ In the context of an atomic operation, atomic means the operation either execute
 
 ## Types of atomic operations
 Atomic operations are faster than implementing atomic transactions, they have the disadvantage of only executing a small set of operations. Atomic operations vary from processor to processor, but the table below from Intel's website shows the basic operations.
-<img src="https://cs2.msutexas.edu/~opsysuser/images/AtomOps_list.jpg" >
+<img src="https://cs2.msutexas.edu/~opsysuser/images/AtomOps_list.PNG" >
 
 
 #### Updated: 4 Apr 2020 @ 1618
