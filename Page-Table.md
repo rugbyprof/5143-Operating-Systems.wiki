@@ -1,3 +1,7 @@
+
+#### Updated: 3 April 2020 @ 2242
+<sup>Updated By: Ben Diekhoff</sup>
+
 ## Page Table
 A page is a data structure that the virtual memory system of OS uses to store the mapping between virtual and physical addresses. Processes in the CPU use virtual addresses, but main memory only uses physical addresses. 
 
@@ -26,6 +30,4 @@ Additionally, page table entries can be associated with a process ID, so two pro
 
 
 
-#### Updated: 3 April 2020 @ 2242
-<sup>Updated By: Ben Diekhoff</sup>
 
