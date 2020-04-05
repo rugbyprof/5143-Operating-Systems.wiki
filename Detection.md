@@ -3,7 +3,6 @@
 <sup>Updated By: NagaSubhash Moturu </sup>
 
 
-Deadlock Detection
 Deadlock detection is the process of actually determining that a deadlock exists and identifying the processes and resources involved in the deadlock.
 The basic idea is to check allocation against resource availability for all possible allocation sequences to determine if the system is in deadlocked state a. Of course, the deadlock detection algorithm is only half of this strategy. Once a deadlock is detected, there needs to be a way to recover several alternatives exists:
 Temporarily prevent resources from deadlocked processes.
@@ -19,15 +18,15 @@ Deadlock Detection Algorithm/ Bankers Algorithm:
 The algorithm employs several time varying data structures:
 Available- A vector of length m indicates the number of available resources of each type.
 Allocation- An n*m matrix defines the number of resources of each type currently allocated to a process. Column represents resource and resource represent process.
-Request- An n*m matrix indicates the current request of each process. If request[i][j] equals k then process Pi is requesting k more instances of resource type Rj.
-We treat rows in the matrices Allocation and Request as vectors, we refer them as Allocationi and Requesti.
+Request- An n*m matrix indicates the current request of each process. If request[i][j] equals k then process P(i) is requesting k more instances of resource type R(j).
+We treat rows in the matrices Allocation and Request as vectors, we refer them as Allocation(i) and Request(i).
 Steps of Algorithm:
-Let Work and Finish be vectors of length m and n respectively. Initialize Work= Available. For i=0, 1, …., n-1, if Requesti = 0, then Finish[i] = true; otherwise, Finish[i]= false.
+Let Work and Finish be vectors of length m and n respectively. Initialize Work= Available. For i=0, 1, …., n-1, if Request(i) = 0, then Finish[i] = true; otherwise, Finish[i]= false.
 Find an index i such that both
 a) Finish[i] == false
-b) Requesti <= Work
+b) Request(i) <= Work
 If no such i exists go to step 4.
-Work= Work+ Allocationi
+Work= Work+ Allocation(i)
 Finish[i]= true
 Go to Step 2.
 If Finish[i]== false for some i, 0<=i<n, then the system is in a deadlocked state. Moreover, if Finish[i]==false the process Pi is deadlocked.
