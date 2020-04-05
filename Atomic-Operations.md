@@ -13,9 +13,31 @@ In the third run, pictured below, thread 1 was interrupted before it was complet
 In the context of an atomic operation, atomic means the operation either executes without interrupt, or doesn't execute at all. An atomic operation doesn't have a "partially executed" state. A simple example of an atomic operation is load or store instruction. In a broader context, several operations can be grouped together atomically. This is referred to as an atomic transaction. An atomic transaction is implemented with lock, monitors, mutexes, and semaphores, which are in turn implemented with atomic operations
 
 ## Types of atomic operations
-Atomic operations are faster than implementing atomic transactions, they have the disadvantage of only executing a small set of operations. Atomic operations vary from processor to processor, but the table below from Intel's website shows the basic operations.
+Atomic operations are faster than implementing atomic transactions, they have the disadvantage of only executing a small set of operations. The table below (from Intel's website) shows some basic operations.
 <img src="https://cs2.msutexas.edu/~opsysuser/images/AtomOps_list.PNG" >
 
+The table below (from our book) shows some Linux supported atomic operations
+<img src="https://cs2.msutexas.edu/~opsysuser/images/AtomOps_list2.PNG" >
+
+## Implementation of a basic lock with atomic operations
+```
+void lock(bool *lock) { 
+    while (test_and_set(lock) == 1); //test and set is atomic
+}
+void unlock(bool *lock) {
+*lock = 0;
+}
+
+//main
+bool *lock;
+int a = 0;
+lock = &a;
+
+Lock(lock);
+//CRITICAL SECTION
+unlock(lock);
+```
+test_and_set sets the value in the memory address held by lock to 1, then returns the previous number held in address. If the value is zero, the critical section can be accessed. Otherwise lock() loops until the thread currently accessing the critical section calls the unlock ()function.
 
 #### Updated: 4 Apr 2020 @ 1618
 <sup>Updated By: Ben Diekhoff</sup>
