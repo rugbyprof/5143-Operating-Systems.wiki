@@ -1,5 +1,6 @@
-#### Updated: 13 Feb 2020 @ 2320
-<sup>Updated By: Whoever Authored Page</sup>
+#### Updated: 5 April 2020 @ 0214
+<sup>Updated By: Ben Diekhoff</sup>
+
 ## Memory Management
 <img src="https://cs2.msutexas.edu/~opsysuser/images/Mem_intro.jpg" width = 400>
 
