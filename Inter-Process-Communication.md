@@ -26,4 +26,4 @@ Message passing allows processes to write and read messages to and from a messag
 ## Shared Memory
 <img src="https://cs2.msutexas.edu/~opsysuser/images/IPC_sharedMem.png" width="700"> 
 
-Shared memory is the fastest method of IPC, because it's a single section of memory that's constantly being updated. There's no need to send and receive files. However, with multiple processes modifying the same set of information, there's the possibility of race conditions. Therefore, the processes need to be [synchronized](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Process-Synchronization)
+Shared memory is the fastest method of IPC, because it's a single section of memory that's constantly being updated. There's no need to send and receive files. However, with multiple processes modifying the same set of information, there's the possibility of race conditions. Therefore, the processes need to be [synchronized](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Process-Synchronization).
