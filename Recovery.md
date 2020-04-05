@@ -1,5 +1,5 @@
 ## Recovery
-#### Updated: 13 Feb 2020 @ 2320
+#### Updated: 4 April 2020 @ 2300
 <sup>Updated By: Matt Stanley</sup>
 
 # Deadlock Recovery Methods
