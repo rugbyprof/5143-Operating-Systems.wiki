@@ -1,7 +1,7 @@
 ## Process States
-#### Updated: 13 Feb 2020 @ 2320
-<sup>Updated By:</sup>
-Process States
+#### Updated: 04 APR 2020 @ 2026
+<sup>Updated By: NagaSubhash Moturu</sup>
+                                            ** Process States**
 
 ![Process states](https://static.javatpoint.com/operating-system/images/os-process-state-diagram.png)
 
