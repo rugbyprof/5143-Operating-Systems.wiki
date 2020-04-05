@@ -1,3 +1,7 @@
+
+#### Updated: 4 Apr 2020 @ 1618
+<sup>Updated By: Ben Diekhoff</sup>
+
 ## Atomic Operations
 An atomic operation is an operation that is guaranteed to be completed without being interrupted. On a single core CPU, any operation that occurs between interrupts is an atomic operation. With multi-threaded processes, atomic operations are vital in preventing indeterminate results caused by [race conditions](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Critical-Section-Problem). With atomic operations, developers can implement [locks](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Mutual-Exclusion), mutexes, [monitors](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Monitors), and [semaphores](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Semaphores).
 
@@ -38,6 +42,3 @@ Lock(lock);
 unlock(lock);
 ```
 Test_and_set() sets the value in the memory address held by lock to 1, then returns the previous number held in address. If the value is zero, the critical section can be accessed. Otherwise lock() loops until the thread currently accessing the critical section calls the unlock() function.
-
-#### Updated: 4 Apr 2020 @ 1618
-<sup>Updated By: Ben Diekhoff</sup>
