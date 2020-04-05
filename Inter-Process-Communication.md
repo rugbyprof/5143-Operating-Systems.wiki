@@ -10,7 +10,7 @@ Common methods of inter process communication are:
 * Pipes
 * Message Passing
 * Shared Memory
-* Semaphores
+
 
 ## Pipes
 <img src="https://cs2.msutexas.edu/~opsysuser/images/IPC_pipes.png" width="400"> 
@@ -19,11 +19,11 @@ Pipes are mostly used for communication between related processes. There are two
 
 ## Message Passing
 <img src="https://cs2.msutexas.edu/~opsysuser/images/IPC_pass.png" width="400"> 
-Message passing allows processes to write and read messages to and from the queue. This can be done synchronously, where the sending process waits until the receiving process has finished receiving (Like a phone call), or asynchronously, where the receiving process can receive the message at a later time (like an email). 
+
+Message passing allows processes to write and read messages to and from a message queue, which is a lined list stored in the kernel. This can be done synchronously, where the sending process waits until the receiving process has finished receiving (Like a phone call), or asynchronously, where the receiving process can receive the message at a later time (like an email).
 
 
 ## Shared Memory
-<img src="https://cs2.msutexas.edu/~opsysuser/images/IPC_share# .png" width="400"> 
+<img src="https://cs2.msutexas.edu/~opsysuser/images/IPC_sharedMem.png" width="700"> 
 
-
-## Semaphores
+Shared memory is the fastest method of IPC, because it's a single section of memory that's constantly being updated. There's no need to send and receive files. However, with multiple processes modifying the same set of information, there's the possibility of race conditions. Therefore, the processes need to be [synchronized](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Process-Synchronization)
