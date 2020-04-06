@@ -1,6 +1,6 @@
 ## Mutual Exclusion
 #### Updated: 06 Apr 2020 @ 1730
-<sup>Updated By: Whoever Authored Page</sup>
+<sup>Updated By: sai chand kilari</sup>
 
 Mutex lock is essentially a variable that is binary nature that provides code wise functionality for mutual exclusion. At times, there maybe multiple threads that may be trying to access same resource like memory or I/O etc. To make sure that there is no overriding. Mutex provides a locking mechanism.
 
