@@ -3,8 +3,14 @@
 <sup>Updated By: Ladelle Augustine</sup>
 
 # What is Virtual Memory?
-   **Virtual memory** also known as **virtual storage** is a memory management technique of an operating system. This uses hardware & software to let the computer compensate for the shortage of physical memory(ex. RAM).
+   **Virtual memory** also known as **virtual storage** is a memory management technique of an operating system. This uses hardware & software to let the computer compensate for the shortage of physical memory. This is done by **temporarily** transferring data from random access memory (RAM) to disk storage. Virtual address space is increased using active memory in RAM and inactive memory in hard disk drives to create contiguous addresses that hold both the application and its data. This creates an illusion to users of a very large "Main" memory.
+
 # How Does Virtual Memory Work?
+## Example: 
+1. An application is running on your computer, it stores the location of the program threads and other data at a virtual address.
+2. During this, the data is actually stored at a physical address in **Random Access Memory** also known as **RAM**. 
+3. If at a later time the RAM space is needed more by another process, then the data can be **swapped** out of RAM aka physical memory into virtual memory.
+
 ## Terms:
 # Types of Virtual Memory.
 # What Are The Limitations With Virtual Memory? 
