@@ -10,6 +10,20 @@ In early computers, **ALL** programs running on a computer shared a single physi
 3. The memory that actually exists on a given machine would not be enough for programs that required more memory.
 
 During the 1960s and early 70s, the technique called Virtual memory was developed that solved those problems.
-The idea is memory is considered to be a series of fixed-size units called a page.
-  * Sizes consisted of 512 bytes, 2K, 4K, 8K etc. 
-Paging mechanism are used to map the virtual addresses available to the  
+
+# Lets think if virtual memory didn't exist?
+Most computers today have 32 or 64 megabytes of RAM available for the CPU to use. This amount of RAM is not enough to run all of the programs that most users expect to run at once. 
+### Example:
+{picture}
+   * If you load an e-mail application, a web browser, word, and a music app into RAM at the same time, we can say that 32 Megabytes is not enough to hold it all.
+     * If there was no virtual memory, then once you fill up all the "Random Access Memory" also known as RAM your computer would say, **"Can Not Load Any More Application, Close Another Application To Load A New One."**
+     * With virtual memory, the computer can look at RAM for areas that have not been recently used and copy the new application. This happens automatically. However, the read & write speed of a hard drive is slower than RAM. The technology of a hard drive is not really focused on accessing smaller pieces of data at a time. 
+     * If the operating system relies heavily on virtual Memory there will be a noticeable performance decline. Changing from one task to another is when you would feel the slowness.
+     * When an operating system has to constantly swap information back and forth between RAM & hard disk. This is called Thrashing. Thrashing makes the computer feel very very slow.
+
+# Benefits of Virtual Memory 
+1. Freeing applications from having to manage a shared memory space.
+2. Increases security due to memory isolation.
+3. Using more memory than might be physically available by using the technique of paging.
+  
+
