@@ -44,3 +44,8 @@
 4. **Round Robin Scheduling**: 
     * This is similar to FCFS scheduling, except that the CPU bursts are assigned with limits called time quantum. 
     * When the process is given the CPU, a timer is set for whatever value has been set for a time quantum.
+
+
+# Sources:
+1. [Study Tonight](https://www.studytonight.com/operating-system/cpu-scheduling)
+2. [Geeks for Geeks](https://www.geeksforgeeks.org/cpu-scheduling-in-operating-systems/)
