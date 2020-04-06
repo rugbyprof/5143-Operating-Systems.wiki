@@ -6,7 +6,7 @@ File System provide efficient access to the disk by allowing data to be stored, 
 Most of the Operating Systems use layering approach for every task including file systems. Every layer of the file system is responsible for some activities.
 The image shown below, elaborates how the file system is divided in different layers, and also the functionality of each layer.
 
-![image of FileSystemStructure](https://cs2.msutexas.edu/~opsysuser/images/os-page-table.png)
+![image of FileSystemStructure](https://cs2.msutexas.edu/~opsysuser/images/os-file-system-structure.png)
 
 * When an application program asks for a file, the first request is directed to the logical file system. The logical file system contains the Meta data of the file and directory structure. If the application program doesn't have the required permissions of the file then this layer will throw an error. Logical file systems also verify the path to the file.
 * Generally, files are divided into various logical blocks. Files are to be stored in the hard disk and to be retrieved from the hard disk. Hard disk is divided into various tracks and sectors. Therefore, in order to store and retrieve the files, the logical blocks need to be mapped to physical blocks. This mapping is done by File organization module. It is also responsible for free space management.
