@@ -11,6 +11,12 @@
 2. During this, the data is actually stored at a physical address in **Random Access Memory** also known as **RAM**. 
 3. If at a later time the RAM space is needed more by another process on your computer, then the data can be **swapped** out of RAM aka physical memory into virtual memory.
 # Types of Virtual Memory.
+The two most common types of virtual memory are:
+  * **Paging**
+  * **Segmentation**
+
 # What Are The Limitations With Virtual Memory? 
+  ***Speed**:
+      * The use of virtual memory slows a computer because data has to be **mapped** between virtual and physical memory. This requires hardware support for address translation.
 # How To Increase Virtual Memory In A System?
 
