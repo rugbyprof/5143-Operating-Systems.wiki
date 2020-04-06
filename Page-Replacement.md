@@ -9,6 +9,7 @@ Since actual physical memory is much smaller than virtual memory, page faults ha
 ## First In First Out (FIFO) algorithm
 
 1)Oldest page in main memory is the one which will be selected for replacement.
+
 2)Easy to implement, keep a list, replace pages from the tail and add new pages at the head.
 
 
@@ -16,6 +17,7 @@ Since actual physical memory is much smaller than virtual memory, page faults ha
 
 1)An optimal page-replacement algorithm has the lowest page-fault rate of all algorithms.
  An optimal page-replacement algorithm exists, and has been called OPT or MIN.
+
 2)Replace the page that will not be used for the longest period of time. Use the time when
  a page is to be used.
 
@@ -24,20 +26,25 @@ Since actual physical memory is much smaller than virtual memory, page faults ha
 
 1)Page which has not been used for the longest time in main memory is the one which will be
  selected for replacement.
+
 2)Easy to implement, keep a list, replace pages by looking back into time.
 
 
 ## Page Buffering algorithm
 
 1)To get a process start quickly, keep a pool of free frames.
+
 2)On page fault, select a page to be replaced.
+
 3)Write the new page in the frame of free pool, mark the page table and restart the process.
+
 4)Now write the dirty page out of disk and place the frame holding replaced page in free pool.
 
 
 ## Least frequently Used(LFU) algorithm
 
 1)The page with the smallest count is the one which will be selected for replacement.
+
 2)This algorithm suffers from the situation in which a page is used heavily during the initial 
 phase of a process, but then is never used again.
 
