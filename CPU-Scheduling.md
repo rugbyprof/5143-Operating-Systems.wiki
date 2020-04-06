@@ -14,7 +14,7 @@
 * This involves switching context, switching to user mode, jumping to the proper location in the user program to restart that program from where it left last time. The dispatcher is expected to be as fast a possible because it is called during every process switch. 
 
 # Types Of Scheduling.
-   1.**Long-term scheduling**:
+   1. **Long-term scheduling**:
         * Decides which processes are going to run on the system.
    2. **Medium-term scheduling**
         * Decides how many processes are going to be running on the CPU actively right now.
