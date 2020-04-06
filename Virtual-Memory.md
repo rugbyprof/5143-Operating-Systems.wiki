@@ -17,6 +17,12 @@ The two most common types of virtual memory are:
 
 # What Are The Limitations With Virtual Memory? 
   * **Speed**:
-      * The use of virtual memory slows a computer because data has to be **mapped** between virtual and physical memory. This requires hardware support for address translation.
+      * The use of virtual memory **SLOWS** a computer because data has to be **mapped** between virtual and physical memory. This requires hardware support for address translation.
+
 # How To Increase Virtual Memory In A System?
+* Most OS allows users to increase virtual Memory from a configuration page.
+1. **Windows**: 
+    * Users can allow the system to manage the amount of Virtual Memory provided dynamically.
+2. **Mac OS**:
+    * Users can use the preferences panel to allot virtual memory.
 
