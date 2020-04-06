@@ -7,9 +7,9 @@
 In paging, the user's view or perception is not the same as the actual memory. The user's view may be that when executing a program it gets loaded in memory somewhere together, the library required by the program is stored together and the stack is stored together. However, paging divides the program into multiple pages and the same for the library and for the stack. 
 
 Let's look at what paging looks like compared to the user's view. 
-{Picture}
+{Picture}<img src="https://cs2.msutexas.edu/~opsysuser/images/picture1paging.png" >
 Let's look at what segmentation looks like compared to the user's view.
-{picture}
+{picture}<img src="https://cs2.msutexas.edu/~opsysuser/images/picture2segmentation.png" >
 
 # Segmentation
 Segmentation supports the user's view or perception. A user's program is divided into a number of segments. The library is loaded in one place, the program is loaded in one place and the stack is loaded in one place. The segment size can range from a few bytes to the MAX size(4GB in 32-bit Intel machines).
