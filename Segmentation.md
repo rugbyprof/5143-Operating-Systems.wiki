@@ -37,7 +37,7 @@ Using the picture we will go step by step.
 * d = 4th byte
 * e = 5th byte
 * f = 6th byte
-* * for segment 2 " Stack ":
+  1b. for segment 2 " Stack ":
 * k = 7th byte
 * l = 8th byte and so on. 
 
