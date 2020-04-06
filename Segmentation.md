@@ -45,6 +45,7 @@ Break down the information:
 * 3rd segment is stored at (0x12).
 
 This information is stored in the Segment Table.
+{picture slide 15}
 
 Below is an example of Segment 1 information.
 
@@ -65,4 +66,5 @@ Below is an example of Segment 1 information.
 4. The base address will then be accessed. 
     * So data "d" is accessed at base address 0X**05**.
 
+## Now that we have applied the knowledge with an example lets look at what is happening in a different way. 
 
