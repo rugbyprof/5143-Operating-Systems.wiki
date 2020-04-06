@@ -12,6 +12,10 @@
 + __Circular Wait__ <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A circular wait occurs when a closed chain of processes exists such that each process holds at least one resource needed by the next process in the chain. Each process continues to wait for the next, resulting in a situation where no process is able to complete its task and free their claimed resources.
 
+<br><br>
+![deadlock](https://cs2.msutexas.edu/~opsysuser/images/deadlock2.png)
+<br><br>
+
 ### Avoiding Deadlock
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;One way to avoid deadlock is through resource denial: only grant resources if granting them cannot result in a future deadlock situation. This is not an easy solution, as the system would need to be able to predict or know the requests for resources that will be made in the future by other processes. One proposed solution to this problem is the __Banker's algorithm__. The Banker's algorithm allows three of the four deadlock conditions to occur: mutual exclusion, hold and wait, and no preemption. This algorithm avoids the fourth (and perhaps most significant) necessary condition: circular wait. 
 <br>
