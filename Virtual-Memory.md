@@ -25,8 +25,9 @@ The two most common types of virtual memory are:
 
 # How To Increase Virtual Memory In A System?
 * Most OS allows users to increase virtual Memory from a configuration page.
-1. **Windows**: 
+1. **Windows** : 
     * Users can allow the system to manage the amount of Virtual Memory provided dynamically.
+<img src="https://cs2.msutexas.edu/~opsysuser/images/pic5windows.png" >
 2. **Mac OS**:
     * Users can use the preferences panel to allot virtual memory.
 
