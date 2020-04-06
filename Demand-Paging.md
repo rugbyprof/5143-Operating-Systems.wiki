@@ -18,3 +18,5 @@ The process includes the following steps :
 5)The page table will updated accordingly.
 
 6)The signal will be sent to the CPU to continue the program execution and it will place the process back into ready state.
+
+![](https://www.tutorialspoint.com/operating_system/images/demand_paging.jpg)
