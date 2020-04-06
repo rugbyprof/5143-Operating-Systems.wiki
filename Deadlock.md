@@ -13,18 +13,17 @@ thread is waiting for a resource to be freed which is controlled by another proc
 
 For example, in the below diagram, Process 1 is holding Resource 1 and waiting for
 resource 2 which is acquired by process 2, and process 2 is waiting for resource 1.
-![image of deadlock](https://cs2.mytexas.edu/~opsysuser/images/deadlock.png)
 
-Deadlock can arise if following four conditions hold simultaneously (Necessary
+####Deadlock can arise if following four conditions hold simultaneously (Necessary
 Conditions)
-Mutual Exclusion: One or more than one resource are non-sharable (Only one
+#####Mutual Exclusion: One or more than one resource are non-sharable (Only one
 process can use at a time)
-Hold and Wait: A process is holding at least one resource and waiting for resources.
-No Preemption: A resource cannot be taken from a process unless the process
+#####Hold and Wait: A process is holding at least one resource and waiting for resources.
+#####No Preemption: A resource cannot be taken from a process unless the process
 releases the resource.
-Circular Wait: A set of processes are waiting for each other in.
+#####Circular Wait: A set of processes are waiting for each other in.
 
-Methods for handling deadlock
+####Methods for handling deadlock
 There are three ways to handle deadlock
 1) Deadlock prevention or avoidance: The idea is to not let the system into deadlock state.
 One can zoom into each category individually, Prevention is done by negating one of above mentioned necessary conditions for deadlock.
