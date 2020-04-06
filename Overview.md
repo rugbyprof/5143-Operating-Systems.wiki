@@ -20,14 +20,26 @@
 
 # Scheduling Algorithms
 ### Some Common scheduling strategies.
+
+<img src="https://cs2.msutexas.edu/~opsysuser/images/FCFS.png" >
+
 1. **FCFS " First Come First Serve" Scheduling**:
      * This is a FIFO queue
      * Simple but can have some very long average wait times especially, if the first process that gets there takes a longer time.
+
+<img src="https://cs2.msutexas.edu/~opsysuser/images/SJF1.png" >
+
 2. **SJF " Shortest Job First" Scheduling**:
      * Pick the fastest & smallest job that needs to be done, get it out of the way first then, repeat again by picking the fastest and smallest job.
      * This algorithm picks a process based on the next shortest CPU burst.
+
+<img src="https://cs2.msutexas.edu/~opsysuser/images/priorityscheduling.png" >
+
 3. **Priority Scheduling**:
      * This is more of a general case of SJF, in which each job is assigned a priority and the job with the highest priority gets scheduled first.
+
+<img src="https://cs2.msutexas.edu/~opsysuser/images/Round-Robin-Scheduling.png" >
+
 4. **Round Robin Scheduling**: 
     * This is similar to FCFS scheduling, except that the CPU bursts are assigned with limits called time quantum. 
     * When the process is given the CPU, a timer is set for whatever value has been set for a time quantum.
