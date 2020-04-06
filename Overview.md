@@ -2,5 +2,16 @@
 #### Updated: 05 March 2020 @ 1900
 <sup>Updated By: Ladelle Augustine</sup>
 
-# Overview of CPU Programming.
-* 
+# Scheduling Criteria.
+* **CPU utilization**:
+    * It would be ideal for the CPU to be busy 100% of the time and waste 0 CPU cycles.
+    * On a real system CPU usage should range from 40% to 90%.
+* **Throughput**:
+    * The number of processes completed per unit time. 
+    * Range from 10 seconds to 1 hour depending on the certain processes.
+* **Turnaround time**:
+    * The time required for a certain process to complete from submission time to completion.
+    * Wall Clock time.
+* Waiting time:
+
+* Response time
