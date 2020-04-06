@@ -50,4 +50,3 @@ The two most common types of virtual memory are:
 1. [Enterprise Storage ](https://www.enterprisestorageforum.com/storage-hardware/virtual-memory.html
 )
 2. [Geeks for Geeks](https://www.geeksforgeeks.org/virtual-memory-in-operating-system/)
-3. 
