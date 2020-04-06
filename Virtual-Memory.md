@@ -41,8 +41,7 @@ The two most common types of virtual memory are:
 
 
 #Terms:
-* **Programs**are collections of logical modules.  
+* **Programs** : are collections of logical modules.  
     * Examples of **logical modules**: Global data, stack, heap, functions, classes, namespace etc.
-* Virtual memory does not split programs into logical modules, instead splits programs into fixed blocks.
-* Mapping: The process of translating virtual addresses into real addresses.
-* Paging or swapping: The copying of virtual pages from disk to main memory. 
+* **Mapping**: The process of translating virtual addresses into real addresses.
+* **Paging or Swapping**: The copying of virtual pages from disk to main memory. 
