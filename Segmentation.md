@@ -36,11 +36,8 @@ Using the picture we will go step by step.
 * c = 3rd byte
 * d = 4th byte
 * e = 5th byte
-* f = 6th byte
-  1b. for segment 2 " Stack ":
-* k = 7th byte
-* l = 8th byte and so on. 
-
+* f = 6th byte.
+* for segment 2 " Stack ": k = 7th byte,l = 8th byte and so on. 
 2. 
 * The segment number **(1) = Library**.
 * The base address **(0x02)** contains the starting physical address where the segment resides in memory.
