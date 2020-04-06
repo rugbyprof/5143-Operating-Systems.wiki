@@ -14,8 +14,8 @@
 3. If at a later time the RAM space is needed more by another process on your computer, then the data can be **swapped** out of RAM aka physical memory into virtual memory.
 # Types of Virtual Memory.
 The two most common types of virtual memory are:
-  * **Paging**: + [**Paging Reference**](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Paging)
-  * **Segmentation**: + [**Segmentation Reference**](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Segmentation)
+  * **Paging**: [**Paging Information**](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Paging)
+  * **Segmentation**: [**Segmentation Information**](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Segmentation)
 
 # What Are The Limitations With Virtual Memory? 
   * **Speed**:
