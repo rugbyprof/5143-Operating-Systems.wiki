@@ -44,7 +44,9 @@ Break down the information:
 * 2nd segment is stored at (0x0d).
 * 3rd segment is stored at (0x12).
 
-This information is stored in the Segment Table. Below is an example of Segment 1 information.
+This information is stored in the Segment Table.
+
+Below is an example of Segment 1 information.
 
 * The segment number **(1) = Library**.
 * The base address **(0x02)** contains the starting physical address where the segment resides in memory.
@@ -53,11 +55,14 @@ This information is stored in the Segment Table. Below is an example of Segment 
 {picture: slide 13}
 
 ### **Step 2**: What do we do with this information to answer the question above?
-1. Get the** base address** for segment 1: (0x02) we look at **02**.
-2. The offset MUST be between 0 & the limit of that segment otherwise not valid.
+1. Get the** base address** for **segment 1: (0x02)** we look at **02**.
+2. The offset** MUST **be between 0 & the limit of that segment otherwise not valid.
     * **Offset < length & offset > 0**.
         *   ex. Seg. # 1: **(3)** < 6 & **(3)** > 0. 
 3. If the 2nd step is completed **without issues**, then **add (+)** base with offset. 
-4. 
+    * **Base address for segment 1** = 02, **Offset** = "**d**" = 3.
+       * 02 **+** 3 = **5**.
+4. The base address will then be accessed. 
+    * So data "d" is accessed at base address 0X**05**.
 
 
