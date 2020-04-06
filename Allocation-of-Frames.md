@@ -3,7 +3,7 @@
 <sup>Updated By: Matt Stanley</sup>
 
 # Allocation of Frames
-Allocation of frames is focused on determined on the best way of allocating a fixed amount of free memory among the current processes. 
+Allocation of frames is focused on determining on the best way of allocating a fixed amount of free memory among the current processes. 
 
 The simplest case of allocating frames is a single-user system. When a user system starts execution, it will generate a sequence of page faults. Free frames from the free-frame list will be given to every page fault until the free-frame list has been exhausted. Once this happens, a page replacement algorithm will be used to select which page to replace with each new page until the process terminates. Once the process ends, the frames will be placed back into the free-frame list. 
 
