@@ -33,7 +33,7 @@
      * Pick the fastest & smallest job that needs to be done, get it out of the way first then, repeat again by picking the fastest and smallest job.
      * This algorithm picks a process based on the next shortest CPU burst.
 
-<img src="https://cs2.msutexas.edu/~opsysuser/images/priorityscheduling.png" >
+<img src="https://cs2.msutexas.edu/~opsysuser/images/priority scheduling.png" >
 
 3. **Priority Scheduling**:
      * This is more of a general case of SJF, in which each job is assigned a priority and the job with the highest priority gets scheduled first.
