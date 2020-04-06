@@ -9,6 +9,8 @@
 * When the CPU becomes idle, the operating system MUST select one of the processes in the ready queue to be executed. The selection process is carried out by the **short-term scheduler** also known as CPU scheduler. 
 * The scheduler selects from among the processes in the memory that are ready to be executed and designates the CPU to one of them.
 
+<img src="https://cs2.msutexas.edu/~opsysuser/images/cpuprocess.png" >
+
 # Dispatcher
 * The dispatcher is the module that gives control of the CPU to the process selected by the short-term scheduler. 
 * This involves switching context, switching to user mode, jumping to the proper location in the user program to restart that program from where it left last time. The dispatcher is expected to be as fast a possible because it is called during every process switch. 
@@ -22,6 +24,8 @@
         * Executes tasks as efficiently as possible.
    4. **I/O scheduling**
 
+<img src="https://cs2.msutexas.edu/~opsysuser/images/typesofscheduling.png" >
+
 # CPU Scheduling Circumstances:
    1. A process switches from the **RUNNING** state to the **WAITING **state.
         * Example: For I/O request or invocation of wait for the termination of one the child processes.
@@ -30,6 +34,7 @@
    3. A process switches from the **WAITING** state to the **READY** state.
         * Example: Completion of I/O
    4. A process terminates.
+
 * Circumstance 1 and 4 shows there is no choice in terms of scheduling. 
   * A **NEW** process if it exists in the ready queue **MUST** be selected for execution.
 * Circumstance 2 and 3 shows there is a choice.
