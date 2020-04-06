@@ -2,7 +2,7 @@
 
 ## Define Multiprocessing, Multiprogramming, Multithreading, Multitasking:
 * [Multiprocessing](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Hardware):  A computer using more than one CPU at a time.
-* [Multiprogramming](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Software): A computer running more than one program at a time {slack, Visual Studio & Firefox}
+* [Multiprogramming](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Software): A computer running more than one program at a time {ex. slack, Visual Studio & Firefox}
 * [Multithreading](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Software):   An extension of multitasking. 
 * [Multitasking](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Hardware):     Task sharing a common resource.
 
