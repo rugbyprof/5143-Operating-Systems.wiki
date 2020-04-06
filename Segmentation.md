@@ -23,6 +23,6 @@ Segmentation can be used to split programs into segments that are more logical.
 * **Simple Segmentation**:
   Each process is divided into a number of segments and all are loaded into memory at run time, they are not all loaded without interruptions or gaps.
 
-## Example of How Segmentation is used.
-# How do we access any particular byte?
+# Example of How Segmentation is used.
+## How do we access any particular byte?
 
