@@ -55,7 +55,6 @@ The two most common types of virtual memory are:
 * **Mapping**: The process of translating virtual addresses into real addresses.
 * **Paging or Swapping**: The copying of virtual pages from disk to main memory. 
 
-#Sources:
-1. [Enterprise Storage ](https://www.enterprisestorageforum.com/storage-hardware/virtual-memory.html
-)
+# Sources:
+1. [Enterprise Storage ](https://www.enterprisestorageforum.com/storage-hardware/virtual-memory.html)
 2. [Geeks for Geeks](https://www.geeksforgeeks.org/virtual-memory-in-operating-system/)
