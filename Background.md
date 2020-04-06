@@ -3,6 +3,8 @@
 <sup>Updated By: Ladelle Augustine</sup>
 
 # Virtual Memory Background
+<img src="https://cs2.msutexas.edu/~opsysuser/images/pic8earlycom.png" >
+
 In early computers, **ALL** programs running on a computer shared a single physical address space. This resulted in many limitations.
 
 1. running multiple programs, programs have to fit in whatever spot is unoccupied at that moment, leading to memory quickly cutting into inconvenient spans. 
