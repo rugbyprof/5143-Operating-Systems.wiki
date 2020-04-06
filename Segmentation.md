@@ -18,9 +18,9 @@ Segmentation supports the user's view or perception. A user's program is divided
 Segmentation can be used to split programs into segments that are more logical.
 
 # Types of Segmentation.
-* Virtual memory segmentation:
+* **Virtual memory segmentation**:
   Each process is divided into a number of segments, not all remain in memory at all times. 
-* Simple Segmentation:
+* **Simple Segmentation**:
   Each process is divided into a number of segments and all are loaded into memory at run time, they are not all loaded without interruptions or gaps.
 
 
