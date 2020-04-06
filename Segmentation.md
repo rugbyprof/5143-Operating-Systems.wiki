@@ -24,10 +24,9 @@ Segmentation can be used to split programs into segments that are more logical.
   Each process is divided into a number of segments and all are loaded into memory at run time, they are not all loaded without interruptions or gaps.
 
 # Example:
-## How to access data "d"?
+## The Question: " What if the user wants to access data "d"?"
 {picture: slide 12}
-
-Using the picture we will go step by step.
+Using the picture we will go step by step on how to do that with segmentation.
 
 ### **Step 1**: Identify the segment number, offset and limit.
 Break down the information:
@@ -45,13 +44,20 @@ Break down the information:
 * 2nd segment is stored at (0x0d).
 * 3rd segment is stored at (0x12).
 
+This information is stored in the Segment Table. Below is an example of Segment 1 information.
+
 * The segment number **(1) = Library**.
 * The base address **(0x02)** contains the starting physical address where the segment resides in memory.
 * The Limit specifies the length **(6)** of the segment.
 
-### **Step 2**: What do we do with this information?
-Breaking down the infro:
-* a,b,c,d,e,f specifies the offset 
-* 1st segment "Library" is s
+{picture: slide 13}
+
+### **Step 2**: What do we do with this information to answer the question above?
+1. Get the** base address** for segment 1: (0x02) we look at **02**.
+2. The offset MUST be between 0 & the limit of that segment otherwise not valid.
+    * **Offset < length & offset > 0**.
+        *   ex. Seg. # 1: **(3)** < 6 & **(3)** > 0. 
+3. If the 2nd step is completed **without issues**, then **add (+)** base with offset. 
+4. 
 
 
