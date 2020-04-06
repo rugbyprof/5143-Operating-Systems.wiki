@@ -1,5 +1,5 @@
 ## Semaphores
-#### Updated: 5 Apr 2020 @ 1242
+#### Updated: 6 Apr 2020 @ 0134
 <sup>Updated By: Corbin Matamoros</sup>
 
 ### Definition:
