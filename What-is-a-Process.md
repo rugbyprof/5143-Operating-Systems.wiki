@@ -1,5 +1,7 @@
 ## What is a Process
-#### Updated: 13 Feb 2020 @ 2320
-<sup>Updated By: Whoever Authored Page</sup>
+#### Updated: 06 Apr 2020 @ 1529
+<sup>Updated By: sai chand kilari</sup>
 
-### A process is a running event based on a data set in system, using for separate scheduling resource for system, it is the basic structure for operating system.  
+### A process is the instance of a computer program that is being executed by one or many threads. It contains the program code and its activity. Depending on the operating system (OS), a process may be made up of multiple threads of execution
+that execute instructions concurrently.it can be divided into four sections - stack,heap, text and data. The following image shows a simplified layout of a process inside main memory.
+![](https://practice.geeksforgeeks.org/ckeditor/images/uploads/1492198362_process_components.jpg)
