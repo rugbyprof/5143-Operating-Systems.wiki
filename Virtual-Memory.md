@@ -15,6 +15,15 @@
 2. During this, the data is actually stored at a physical address in **Random Access Memory** also known as **RAM**. 
 3. If at a later time the RAM space is needed more by another process on your computer, then the data can be **swapped** out of RAM aka physical memory into virtual memory.
 
+<img src="https://cs2.msutexas.edu/~opsysuser/images/picture4process.png" >
+
+* What is responsible for keeping track of all data during swaps?
+     * The computer's memory manager.
+* How does it do that?
+     * Maintains a table that maps virtual addresses used by operating systems & applications to the physical address that data is stored in. When data is swapped the table is updated. The given virtual address always points to the correct physical location.
+     
+
+
 ## Check Out Background For More Detail: 
 * [Background of Virtual Memory](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Background)
 
