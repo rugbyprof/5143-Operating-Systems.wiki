@@ -39,3 +39,10 @@ The two most common types of virtual memory are:
 2. **Mac OS**:
     * Users can use the preferences panel to allot virtual memory.
 
+
+#Terms:
+* **Programs**are collections of logical modules.  
+    * Examples of **logical modules**: Global data, stack, heap, functions, classes, namespace etc.
+* Virtual memory does not split programs into logical modules, instead splits programs into fixed blocks.
+* Mapping: The process of translating virtual addresses into real addresses.
+* Paging or swapping: The copying of virtual pages from disk to main memory. 
