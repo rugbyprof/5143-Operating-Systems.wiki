@@ -19,7 +19,7 @@
 * **Response time**:
     * The time it takes in an interactive program from the issuance of a command to the beginning of the response to that command.
 
-# Scheduling Algorithms
+# Overview Of A Few Scheduling Algorithms
 ### Some Common scheduling strategies.
 
 <img src="https://cs2.msutexas.edu/~opsysuser/images/FCFS.png" >
