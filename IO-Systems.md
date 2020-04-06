@@ -44,7 +44,7 @@ It is good practice to implement IO request scheduling to handle multiple IO req
 NOTE: IO requests can return an error bit should a transient or permanent error occur. 
 
 ### Sources:
-1. [UIC (all images from here, too)](https://www.cs.uic.edu/~jbell/CourseNotes/OperatingSystems/13_IOSystems.html)
+1. [UIC (all images from here)](https://www.cs.uic.edu/~jbell/CourseNotes/OperatingSystems/13_IOSystems.html)
 2. [Tech Differences](https://techdifferences.com/difference-between-interrupt-and-polling-in-os.html)
 3. [gauss.ececs.us.edu](http://gauss.ececs.uc.edu/Courses/c4029/lectures/dma.pdf)
 4. [Rukshani Athapathu on Medium](https://medium.com/coderscorner/tale-of-client-server-and-socket-a6ef54a74763)
