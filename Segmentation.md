@@ -26,7 +26,11 @@ Segmentation can be used to split programs into segments that are more logical.
 # Example:
 ## How to access data "d"?
 {picture: slide 12}
+
 Using the picture we will go step by step.
-* 
+
+### **Step 1**: Identify the segment number & offset.
+* The segment number **(1) = Library**.
+* The base address **(0x02)** contains the starting physical address where the segment reside in memory.
 
 
