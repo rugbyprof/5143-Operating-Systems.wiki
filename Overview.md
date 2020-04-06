@@ -2,7 +2,8 @@
 #### Updated: 05 March 2020 @ 1900
 <sup>Updated By: Ladelle Augustine</sup>
 
-# Scheduling Criteria.
+# Overview of CPU Scheduling 
+## Scheduling Criteria.
 ### When thinking of what would be the best scheduling algorithm consider the following.
 * **CPU utilization**:
     * It would be ideal for the CPU to be busy 100% of the time and waste 0 CPU cycles.
