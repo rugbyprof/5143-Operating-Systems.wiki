@@ -66,5 +66,5 @@ Below is an example of Segment 1 information.
 4. The base address will then be accessed. 
     * So data "d" is accessed at base address 0X**05**.
 
-## Now that we have applied the knowledge with an example lets look at what is happening in a different way. 
+### Now that we have applied the knowledge with an example lets look at what is happening in a different way. 
 
