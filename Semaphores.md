@@ -13,7 +13,6 @@ Counting semaphores have two operations that modify its state, and we will call 
 
 <img src="https://cs2.msutexas.edu/~opsysuser/images/mutualex.png" width="600" alt="Figure 1 - Mutual Exclusion Code Example">
 
-
 **Figure 2 - Processes Accessing Shared Data Guarded by a Counting Semaphore**
 
 <img src="https://cs2.msutexas.edu/~opsysuser/images/semaphore.png" width="600" alt="Figure 2 - Processes Accessing Shared Data Guarded by a Counting Semaphore">
