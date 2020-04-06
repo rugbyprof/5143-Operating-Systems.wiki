@@ -6,6 +6,9 @@
 
 * **CPU Scheduling** is a process that allows one process to use the CPU while the execution of another process is on **HOLD**(in waiting state) because of the unavailability of any resource like I/O etc. In doing this the operating system makes the computer more **productive**.
 
+* When the CPU becomes idle, the operating system MUST select one of the processes in the ready queue to be executed. The selection process is carried out by the **short-term scheduler** also known as CPU scheduler. 
+* The scheduler selects from among the processes in the memory that are ready to be executed and designates the CPU to one of them.
+
 # Types Of Scheduling.
    1.**Long-term scheduling**:
         * Decides which processes are going to run on the system.
@@ -15,7 +18,11 @@
         * Executes tasks as efficiently as possible.
    4. **I/O scheduling**
 
-# Why is CPU Scheduling Important?
+# Dispatcher
+* The dispatcher is the module that gives control of the CPU to the process selected by the short-term scheduler. 
+* This involves switching context, switching to user mode, jumping to the proper location in the user program to restart that program from where it left last time. The dispatcher is expected to be as fast a possible because it is called during every process switch. 
 
-* **Term to know**: 
+
+# Term to know 
   * **CPU** = Central Processing Unit.
+  * **Dispatcher Latency**: is the time ii takes for the dispatcher to stop one process and start another process.
