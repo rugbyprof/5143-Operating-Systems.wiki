@@ -1,3 +1,3 @@
-## 
+## CPU Scheduling
 #### Updated: 05 March 2020 @ 1900
 <sup>Updated By: Ladelle Augustine</sup>
