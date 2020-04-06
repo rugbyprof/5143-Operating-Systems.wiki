@@ -6,6 +6,7 @@ Since actual physical memory is much smaller than virtual memory, page faults ha
 
 Different page replacement algorithms:
 ##First In First Out (FIFO) algorithm
+
 1)Oldest page in main memory is the one which will be selected for replacement.
 2)Easy to implement, keep a list, replace pages from the tail and add new pages at the head.
 
