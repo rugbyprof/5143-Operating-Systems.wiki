@@ -14,6 +14,10 @@
 1. Let's say an application is running on your computer, it stores the location of the program threads and other data at a virtual address.
 2. During this, the data is actually stored at a physical address in **Random Access Memory** also known as **RAM**. 
 3. If at a later time the RAM space is needed more by another process on your computer, then the data can be **swapped** out of RAM aka physical memory into virtual memory.
+
+### Check out Background for more detail : 
+* [Background of Virtual Memory](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Background)
+
 # Types of Virtual Memory.
 The two most common types of virtual memory are:
   * **Paging**: [**Paging Information**](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Paging)
