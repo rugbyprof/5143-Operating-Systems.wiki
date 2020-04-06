@@ -56,3 +56,6 @@
 # Term to know 
   * **CPU** = Central Processing Unit.
   * **Dispatcher Latency**: is the time it takes for the dispatcher to stop one process and start another process.
+#Sources:
+1. [Study Tonight](https://www.studytonight.com/operating-system/cpu-scheduling)
+2. [Geeks for Geeks](https://www.geeksforgeeks.org/cpu-scheduling-in-operating-systems/)
