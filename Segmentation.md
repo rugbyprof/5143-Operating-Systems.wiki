@@ -42,7 +42,7 @@ Break down the information:
 * d = 4th byte.
 * e = 5th byte.
 * f = 6th byte.
-* for segment 2 " Stack ": k = 7th byte,l = 8th byte and so on. 
+* for segment 2 " Stack ": k = 7th byte, l = 8th byte and so on. 
 
 2. All segments are stored in Memory.
 * 1st segment is stored at (0x02).
