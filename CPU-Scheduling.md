@@ -36,9 +36,18 @@
 * For Circumstance 1 & 4 the scheduling scheme is non-preemptive.
 * For Circumstances 2 & 3 the scheduling scheme is preemptive.
 
+# Non-Preemptive Scheduling
+* When non-preemptive scheduling occurs, once the CPU has been assigned to a process, the process keeps the CPU **UNTIL** it releases the CPU, by **terminating** or **switching** to the **waiting** state.
+* This scheduling is used by **Microsoft Windows & Apple Macintosh** operating system. 
+* Because it does not require the special hardware(**ex. a timer**) non-preemptive scheduling is the only method that can be used on certain hardware platforms.
 
+# Preemptive Scheduling
+* When preemptive scheduling occurs, the tasks are usually assigned with priorities. 
+* Sometimes it is necessary to run a certain task that has a higher priority before another task although it is running. Because of this the running task is interrupted for some "time" and resumes later when the priority task has finished its execution.
 
+# Switch over the OVERVIEW to get more information.
+* [Background of Virtual Memory](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Overview)
 
 # Term to know 
   * **CPU** = Central Processing Unit.
-  * **Dispatcher Latency**: is the time ii takes for the dispatcher to stop one process and start another process.
+  * **Dispatcher Latency**: is the time it takes for the dispatcher to stop one process and start another process.
