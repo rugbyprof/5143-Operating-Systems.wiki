@@ -30,15 +30,21 @@ Segmentation can be used to split programs into segments that are more logical.
 Using the picture we will go step by step.
 
 ### **Step 1**: Identify the segment number, offset and limit.
+Break down the information:
 1. from the picture a,b,c,d,e,f specifies the offset of segment 1 "Library".
-* a = 1st byte
-* b = 2nd byte
-* c = 3rd byte
-* d = 4th byte
-* e = 5th byte
+* a = 1st byte.
+* b = 2nd byte.
+* c = 3rd byte.
+* d = 4th byte.
+* e = 5th byte.
 * f = 6th byte.
 * for segment 2 " Stack ": k = 7th byte,l = 8th byte and so on. 
-2. 
+
+2. All segments are stored in Memory.
+* 1st segment is stored at (0x02).
+* 2nd segment is stored at (0x0d).
+* 3rd segment is stored at (0x12).
+
 * The segment number **(1) = Library**.
 * The base address **(0x02)** contains the starting physical address where the segment resides in memory.
 * The Limit specifies the length **(6)** of the segment.
