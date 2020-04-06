@@ -6,5 +6,7 @@
 that execute instructions concurrently.
 
 It can be divided into four sections - stack,heap, text and data. 
+
+
 The following image shows a simplified layout of a process inside main memory.
 ![](https://practice.geeksforgeeks.org/ckeditor/images/uploads/1492198362_process_components.jpg)
