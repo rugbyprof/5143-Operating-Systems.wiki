@@ -84,4 +84,4 @@ Translation of Two-dimensional Logical Address to One-dimensional Physical Addre
 ## Disadvantages
 * When the processes are loaded and removed from the memory, the free memory space is broken into little pieces which, caused external fragmentation. 
 
-### Hope This helps. 
+# Hope this helps you understand segmentation. 
