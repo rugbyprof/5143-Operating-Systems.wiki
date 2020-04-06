@@ -30,6 +30,8 @@ The two most common types of virtual memory are:
 1. **Windows** : 
     * Users can allow the system to manage the amount of Virtual Memory provided dynamically.
 
+<img src="https://cs2.msutexas.edu/~opsysuser/images/pic7macos.jfif" >
+
 2. **Mac OS**:
     * Users can use the preferences panel to allot virtual memory.
 
