@@ -15,6 +15,7 @@
 # Types of Virtual Memory.
 The two most common types of virtual memory are:
   * **Paging**
++ [**Paging**](https://github.com/rugbyprof/5143-Operating-Systems/wiki/Paging)
   * **Segmentation**
 
 # What Are The Limitations With Virtual Memory? 
