@@ -9,3 +9,6 @@ In the earlier days of computers, processors spent too much time idle, often wai
 As opposed to a uniprocessor environment, a symmetric multiprocessor environment includes two or more linked processors that are comparable in capability, share the same resources, perform the same functions, and are controlled by an operating system that provides communication between processors at even the data element level. These processors can work in parallel and even act as each other's backup should one fail. Of course, this architecture comes with its own complications, such as cache coherence (data modified in one processor's cache could invalidate the data in another processor's cache). 
 
 When multiple processors can be placed on one chip (read: multiple cores can be placed on one die) the processor become multi-core. A processor with multiple cores is, no duh, a multicore processor, where each core possesses the same hardware found in a single-core processor: an ALU, a control unit, caches, pipeline hardware, etc. 
+
+### Sources
+1. [Operating Systems: Internals and Design Principles by William Stallings, 7th edition](https://www.pearson.com/us/higher-education/product/Stallings-Operating-Systems-Internals-and-Design-Principles-7th-Edition/9780132309981.html)
