@@ -23,5 +23,5 @@ When multiple processors can be placed on one chip (read: multiple cores can be 
 <img src="https://cs2.msutexas.edu/~opsysuser/images/intel.png" width="400" atl="Figure 3 - Intel Core i7 Block Diagram">
 
 ### Sources
-1. [Operating Systems: Internals and Design Principles by William Stallings, 7th edition](https://www.pearson.com/us/higher-education/product/Stallings-Operating-Systems-Internals-and-Design-Principles-7th-Edition/9780132309981.html)
-2. [Computer Organization and Architecture: Designing for Performance by William Stallings, 8th edition](https://www.pearson.com/us/higher-education/product/Stallings-Computer-Organization-and-Architecture-Designing-for-Performance-8th-Edition/9780136073734.html)
+1. [Operating Systems: Internals and Design Principles by William Stallings, 7th edition (Figures 2 and 3 from here)](https://www.pearson.com/us/higher-education/product/Stallings-Operating-Systems-Internals-and-Design-Principles-7th-Edition/9780132309981.html)
+2. [Computer Organization and Architecture: Designing for Performance by William Stallings, 8th edition (Figure 1 from here)](https://www.pearson.com/us/higher-education/product/Stallings-Computer-Organization-and-Architecture-Designing-for-Performance-8th-Edition/9780136073734.html)
