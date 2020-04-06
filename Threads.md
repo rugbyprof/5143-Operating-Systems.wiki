@@ -10,10 +10,8 @@ Author: Broday Walker
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;When studying threads, it is important to understand the link between threads and processes. A __process__ is defined as the unit of resource allocation and a unit of protection, which includes a virtual address space that holds the process image, protected access to processors, other processes, files, and I/O resources. A process includes a process control block, the virtual address space, a user stack, and a kernel stack as shown below. 
 <br><br>
-[thread_stack](https://cs2.msutexas.edu/~opsysuser/images/thread_stack.jpg)
+![thread_stack](https://cs2.msutexas.edu/~opsysuser/images/thread_stack.jpg)
 <br><br>
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 
 References: <br> 
