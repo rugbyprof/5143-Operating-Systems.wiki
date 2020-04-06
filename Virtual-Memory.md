@@ -7,7 +7,7 @@
 
 # How Does Virtual Memory Work?
 ## Example: 
-1. An application is running on your computer, it stores the location of the program threads and other data at a virtual address.
+1. Let's say an application is running on your computer, it stores the location of the program threads and other data at a virtual address.
 2. During this, the data is actually stored at a physical address in **Random Access Memory** also known as **RAM**. 
 3. If at a later time the RAM space is needed more by another process on your computer, then the data can be **swapped** out of RAM aka physical memory into virtual memory.
 # Types of Virtual Memory.
