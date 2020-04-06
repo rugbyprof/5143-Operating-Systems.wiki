@@ -6,7 +6,7 @@ A process is basically a program in execution. The execution of a process must p
 A process is defined as an entity which represents the basic unit of work to be implemented in the system.
 To put it in simple terms, we write our computer programs in a text file and when we execute this program, it becomes a process which performs all the tasks mentioned in the program.
 
-When a program is loaded into the memory and it becomes a process, it can be divided into four sections ─ stack, heap, text and data. The following image shows a simplified layout of a process inside main memory 
+When a program is loaded into the memory and it becomes a process, it can be divided into four sections ─ stack, heap, text and data.
 
 In computing, a process is the instance of a computer program that is being executed by one or many threads. It contains the program code and its activity. Depending on the operating system (OS), a process may be made up of multiple threads of execution that execute instructions concurrently.
 
