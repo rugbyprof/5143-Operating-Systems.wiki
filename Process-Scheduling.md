@@ -1,5 +1,5 @@
 ## 
-#### Updated: 13 Feb 2020 @ 2320
+#### Updated: 6 April 2020 @ 2225
 <sup>Updated By: Demi Fasanya</sup>
 
 # **Process Scheduling** 
@@ -22,4 +22,8 @@ The OS can use different policies to manage each queue (FIFO, Round Robin, Prior
 * **Not Running** - Processes that are not running are kept in queue, waiting for their turn to execute. Each entry in the queue is a pointer to a particular process. The queues are implemented using linked list. 
 
 When a process is interrupted, that process is transferred in the waiting queue. If the process has completed or aborted, the process exits. In either case, **the dispatcher** is responsible to select a process from the queue to execute next.
+
+
+# Source
+[OS Process Scheduling - Tutorials Point](https://www.tutorialspoint.com/operating_system/os_process_scheduling.htm)
 
