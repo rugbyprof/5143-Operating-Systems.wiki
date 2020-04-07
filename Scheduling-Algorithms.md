@@ -1,5 +1,5 @@
 ## 
-#### Updated: 13 Feb 2020 @ 2320
+#### Updated: 6 April 2020 @ 2224
 <sup>Updated By: Demi Fasanya</sup>
 
 # Scheduling Algorithms
