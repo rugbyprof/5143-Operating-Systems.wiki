@@ -10,7 +10,7 @@
 
 **ready** describes a process which is schedules and waiting its turn to utilize the system's resources.
 
-**running* describes a process which is actively running inside the CPU and utilizing system resources.
+**running** describes a process which is actively running inside the CPU and utilizing system resources.
 
 **blocked** describes a process which cannot run until a condition is met, such as receiving input from the user. This is not the same as waiting for its turn in the process schedule, as it is relying on outside factors.
 
