@@ -16,6 +16,9 @@
 
 **waiting** is a key word with different meanings. Depending on the diagram/reference, waiting may be used in place of the *ready* state or the *blocked* state.
 
+![Process States diagram](https://i.stack.imgur.com/KqZRe.png)
+*a diagram of process states in action*
+
 ### Process identification
 
 ### Process control
