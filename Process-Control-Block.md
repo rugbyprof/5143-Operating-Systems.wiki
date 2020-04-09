@@ -21,6 +21,11 @@
 
 ### Process identification
 
+In every operating system, some form of unique process identifier is assigned to every new process. The PID is usually the first piece of information stored in a control block so that other processes can ensure they've accessed the correct process. (Other processes may need a process's pid, such as the cases of process managers or subprocesses) What form the identifiers take and where they are stored is somewhat arbitrary, with no significant effects on performance despite the differences between platforms.
+
+![process table with pid->pcb mapping](https://media.geeksforgeeks.org/wp-content/uploads/process-control-block.jpg)
+*process table with pid->pcb mapping*
+
 ### Process control
 
 This page is still a WIP. More to come soon.
