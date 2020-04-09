@@ -1,7 +1,8 @@
 ## Thrashing
-#### Updated: 8th April 2020 @ 0018
+#### Updated: 9th April 2020 @ 1607
 <sup>Updated By: Jeremy Glebe</sup>
-Thrashing is a very important topic in Operating Systems, but ultimately a simple one. If one is familiar with the concepts of **virtual memory**, **page faults** and **swapping**, then thrashing can be simplified as conditions in which an Operating System must perform a very large amount of swapping in a very short amount of time. Therefore, to explain thrashing in precise fashion, we will first go over the above terminology.
+
+Thrashing is a very important topic in Operating Systems, but ultimately a simple one. If one is familiar with the concepts of **virtual memory**, **page faults** and **swapping**, then thrashing can be simplified as conditions in which an Operating System must perform a very large amount of swapping in a very short amount of time. Therefore, to explain thrashing in concise fashion, we will first go over the above terminology.
 
 Virtual memory refers to the practice of create memory maps which include much more main memory than is actually available, allowing programs to load themselves into "main memory" as needed. In reality, however, when main memory is exceeded, the Operating System places programs into secondary memory and handles how they are loaded when needed.
 
@@ -16,6 +17,4 @@ Another place this happens quite frequently in multi-programming. While multi-pr
 ![thrashing relative to multi-programming](https://media.geeksforgeeks.org/wp-content/uploads/2-103.png)
 *thrashing relative to multi-programming*
 
-Since I/O is very very slow, and each swap requires I/O to move the existing stuff in main memory AND I/O to move the stuff in secondary memory, thrashing can create very serious performance impacts. Thus, several methods have been developed to handle thrashing situations.
-
-This page is still a WIP. More to come soon.
+Since I/O is very very slow, and each swap requires I/O to move the existing stuff in main memory AND I/O to move the stuff in secondary memory, thrashing can create very serious performance impacts.
