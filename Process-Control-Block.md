@@ -1,5 +1,5 @@
 ## Process Control Block
-#### Updated: 30 April 2020 @ 16160
+#### Updated: 30 April 2020 @ 1500
 <sup>Updated By: Jeremy Glebe</sup>
 
 ### A process control block is a data structure of operating system, using for saving the information of process. That usually includes:
