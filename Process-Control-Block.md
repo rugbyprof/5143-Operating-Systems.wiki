@@ -4,6 +4,10 @@
 
 ### A process control block is a data structure of operating system, using for saving the information of process. That usually includes:
 
+### Process control
+
+Process control is the general term applied to concepts involving the PCB and process management. The below subjects are branches of process control and are explained in depth.
+
 ### Process state: new, ready, running, waiting and block
 
 **new** or **created** describes a process which has been stored but has not yet been scheduled for usage of any of the system's resources. Most of the time, the scheduler automatically approves processes. Large distributed systems may not approve automatically in order to avoid spreading their resources too thin.
@@ -26,6 +30,3 @@ In every operating system, some form of unique process identifier is assigned to
 ![process table with pid->pcb mapping](https://media.geeksforgeeks.org/wp-content/uploads/process-control-block.jpg)
 *process table with pid->pcb mapping*
 
-### Process control
-
-This page is still a WIP. More to come soon.
