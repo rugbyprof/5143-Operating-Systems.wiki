@@ -1,6 +1,6 @@
 ## Critical Section Problem
-#### Updated: 13 Feb 2020 @ 2320
-<sup>Updated By: Whoever Authored Page</sup>
+#### Updated: 30th April 2020 @ 1500
+<sup>Updated By: Jeremy Glebe</sup>
 
 Just because a device (or program, in the case of threading) is running multiple processes, doesn't mean that every portion of it's code is sharing resources. In fact, that would take away much of the point of multiprocessing. The **Critical Section** is the portion of the code which accesses a shared resource. The Critical Section Problem is a general term used to refer to the issue of resolving what processes can execute their critical sections and when.
 
