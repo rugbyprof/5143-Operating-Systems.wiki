@@ -10,6 +10,8 @@ kernel-level threads(KLTs), also called system-level threads
 ## User – level threads:
 In pure user-level threads, all of the work during thread management is done by the application itself, and the kernel is not aware of the existence of threads. Applications can be programmed to be multithreaded by using a threads library, which contains code for creating and destroying threads, scheduling thread execution, passing messages and data between threads, and saving and restoring thread contexts.
 
+![](https://cs2.msutexas.edu/~opsysuser/images/user_thread.jpg)
+
 ### Advantages of user-level threads:
 1. Thread switching does not require kernel mode privileges, since all of the thread management is within the user address space of a process. Therefore, the process will not switch to kernel mode in order to do thread management. This saves the overhead of switching between the two kernel modes.
 
@@ -27,6 +29,8 @@ In pure user-level threads, all of the work during thread management is done by 
 
 ## Kernel-level threads:
 In kernel-level threading, all of the work of thread management is done by the kernel and threads are handled by the operating system. There is no thread management code in the process itself, but simply an application programming interface (API) to the kernel thread facility. Windows is a prime example of kernel-level threading.
+
+![](https://cs2.msutexas.edu/~opsysuser/images/kernal_thread.jpg)
 
 ### Advantages of kernel-level threading:
 1. Each thread can be treated separately, rather than having one process sliced over many threads.
