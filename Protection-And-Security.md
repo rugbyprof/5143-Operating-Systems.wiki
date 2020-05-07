@@ -1,9 +1,11 @@
 ## Protection And Security
-#### Updated: 6 April 2020 @ 1600
+#### Updated: 7 May 2020 @ 1600
 <sup>Updated By: Matt Stanley</sup>
 
 # Protection 
 Protection refers to mechanisms for controlling the access of programs, processes, or users to the resources defined by a computer system. The main goals of protection are to prevent the mischievous, intentional violation of an access restriction by a user and to ensure that each program uses system resources only in ways the operating system should let them. Protection can also improve reliability by detecting errors at the interfaces between component subsystems.
+
+![](https://cs2.msutexas.edu/~opsysuser/images/protection_ring.png)
 
 # Security
 Security in operating systems refers to specified steps or measures used to protect the OS and computer resources from threats, viruses, worms, malware or remote hackers. Unlike protection which is only worried about the internal environment of the computer, security takes into consideration the computer’s external environment as well. Security must be maintained at four levels:
@@ -43,3 +45,5 @@ System and network threats involve the abuse of services and network connections
 Worms – worms are malicious processes that use the spawn mechanism to duplicate themselves. The goal of worms is to use their replication to consume system resources and slow down tasks on a system or network. Worms are especially dangerous on networks since they can duplicate themselves among systems and therefore shut down an entire network.
 
 Denial of service – are aimed to disrupt use of a system or facility. DOS attacks can fall into two categories: attacks where they use so many facility resources that no useful work can be done, and attacks that involve disrupting the network of the facility. One common type of DOS attacks are DDOS (Distributed denial of service) attacks. These attacks are launched from multiple sites or sources at once, which makes them extremely difficult to stop.
+
+![](https://cs2.msutexas.edu/~opsysuser/images/cyber.jpg)
