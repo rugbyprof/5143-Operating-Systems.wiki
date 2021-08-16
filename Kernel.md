@@ -45,5 +45,5 @@ There will be three major kernel design architectures discussed here: monolithic
 3. [Quora](https://www.quora.com/What-exactly-is-the-Kernel-How-does-it-differ-from-OS)
 4. [webopedia](https://www.webopedia.com/TERM/K/kernel.html)
 5. [educba](https://www.educba.com/monolithic-kernel/)
-6. [The Linux Kernel Module Programming Guide](https://linux.die.net/lkmpg/x40.html)
+6. [The Linux Kernel Module Programming Guide](https://sysprog21.github.io/lkmpg/)
 7. [Guru99](https://www.guru99.com/microkernel-in-operating-systems.html)
